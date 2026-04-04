@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VegBite Menu</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Menu CSS -->
+    <link rel="stylesheet" href="/css/Menu.css">
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="menu-hero">
+  <!-- Back to Home Button -->
+  <a href="/" class="back-to-home-btn" title="Back to Home">
+    <i class="fas fa-arrow-left"></i>
+  </a>
+  
+  <div class="hero-content">
+    <h1 class="hero-title">Discover Our Delicious Menu</h1>
+    <p class="hero-subtitle">Fresh ingredients, authentic flavors, and unforgettable taste experiences await you</p>
+    <div class="hero-buttons">
+      <a href="#menu-categories" class="hero-btn primary">Explore Menu</a>
+      <a href="/html/Contact.html" class="hero-btn secondary">Contact Us</a>
+    </div>
+  </div>
+  <div class="hero-image-wrapper">
+    <img src="/Images/Menu/menuhero.png" alt="VegBites Menu" class="hero-image">
+  </div>
+</section>
+
+<section class="menu-page" id="menu-categories">
+
+  <!-- Menu Header with Search and Cart -->
+  <div class="menu-header">
+    <h1 class="title">Our Menu</h1>
+    <div class="menu-controls">
+      <div class="cart-icon" onclick="goToCart()">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count">0</span>
+      </div>
+    </div>
+    <div class="search-bar">
+      <i class="fas fa-search"></i>
+      <input type="text" id="searchInput" placeholder="Search for dishes...">
+    </div>
+  </div>
+
+  <!-- Category Filter Buttons -->
+  <div class="categories">
+    <button class="category-btn active" data-category="all">All</button>
+    <button class="category-btn" data-category="appetizers">Appetizers</button>
+    <button class="category-btn" data-category="soups">Soups</button>
+    <button class="category-btn" data-category="main-courses">Main Courses</button>
+    <button class="category-btn" data-category="pizza">Pizza</button>
+    <button class="category-btn" data-category="desserts">Desserts</button>
+    <button class="category-btn" data-category="drinks">Drinks</button>
+  </div>
+
+  <!-- Menu Items Grid -->
+  <div class="menu-grid" id="menuGrid">
+    <!-- 🍃 APPETIZERS (Starters) -->
+    <div class="menu-card" data-category="appetizers">
+      <img src="/Images/Menu/APPETIZERS (Starters)/Paneer Tikka Makhmali.jpg" alt="Paneer Tikka">
+      <div class="card-content">
+        <h3>Paneer Tikka</h3>
+        <div class="tags">
+          <span class="tag spicy">Spicy</span>
+          <span class="tag bestselling">Bestseller</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.5</span>
+        </div>
+        <p class="price">₹180</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="appetizers">
+      <img src="/Images/Menu/APPETIZERS (Starters)/veg spring roll.jpg" alt="Veg Spring Rolls">
+      <div class="card-content">
+        <h3>Veg Spring Rolls</h3>
+        <div class="tags">
+          <span class="tag healthy">Healthy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <span class="rating-number">4.0</span>
+        </div>
+        <p class="price">₹120</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="appetizers">
+      <img src="/Images/Menu/APPETIZERS (Starters)/hara bhara kabab.jpg" alt="Hara Bhara Kabab">
+      <div class="card-content">
+        <h3>Hara Bhara Kabab</h3>
+        <div class="tags">
+          <span class="tag healthy">Healthy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.3</span>
+        </div>
+        <p class="price">₹150</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="appetizers">
+      <img src="/Images/Menu/APPETIZERS (Starters)/Crispy Corn Cheese Balls .jpg" alt="Cheese Corn Balls">
+      <div class="card-content">
+        <h3>Cheese Corn Balls</h3>
+        <div class="tags">
+          <span class="tag cheesy">Cheesy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="rating-number">4.8</span>
+        </div>
+        <p class="price">₹140</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="appetizers">
+      <img src="/Images/Menu/APPETIZERS (Starters)/crispy baby corn.jpg" alt="Crispy Baby Corn">
+      <div class="card-content">
+        <h3>Crispy Baby Corn</h3>
+        <div class="tags">
+          <span class="tag crispy">Crispy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <span class="rating-number">4.1</span>
+        </div>
+        <p class="price">₹130</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 🍲 SOUPS -->
+    <div class="menu-card" data-category="soups">
+      <img src="/Images/Menu/soups/tomato soup.jpg" alt="Tomato Soup">
+      <div class="card-content">
+        <h3>Tomato Soup</h3>
+        <div class="tags">
+          <span class="tag healthy">Healthy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.4</span>
+        </div>
+        <p class="price">₹80</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="soups">
+      <img src="/Images/Menu/soups/sweetcorn soup.jpg" alt="Sweet Corn Soup">
+      <div class="card-content">
+        <h3>Sweet Corn Soup</h3>
+        <div class="tags">
+          <span class="tag bestselling">Bestseller</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="rating-number">4.7</span>
+        </div>
+        <p class="price">₹90</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="soups">
+      <img src="/Images/Menu/soups/hot & sour soup.jpg" alt="Hot & Sour Soup">
+      <div class="card-content">
+        <h3>Hot & Sour Soup</h3>
+        <div class="tags">
+          <span class="tag spicy">Spicy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <span class="rating-number">4.2</span>
+        </div>
+        <p class="price">₹85</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="soups">
+      <img src="/Images/Menu/soups/Vegetable Manchow Soup.jpg" alt="Manchow Soup">
+      <div class="card-content">
+        <h3>Manchow Soup</h3>
+        <div class="tags">
+          <span class="tag spicy">Spicy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.6</span>
+        </div>
+        <p class="price">₹95</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="soups">
+      <img src="/Images/Menu/soups/mushroom soup.jpg" alt="Cream of Mushroom Soup">
+      <div class="card-content">
+        <h3>Cream of Mushroom Soup</h3>
+        <div class="tags">
+          <span class="tag creamy">Creamy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="rating-number">4.9</span>
+        </div>
+        <p class="price">₹110</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- MAIN COURSES -->
+    <div class="menu-card" data-category="main-courses">
+      <img src="/Images/Menu/Main-course/paneerbuuter.jpg" alt="Paneer Butter Masala">
+      <div class="card-content">
+        <h3>Paneer Butter Masala</h3>
+        <div class="tags">
+          <span class="tag bestselling">Bestseller</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="rating-number">4.8</span>
+        </div>
+        <p class="price">₹220</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="main-courses">
+      <img src="/Images/Menu/Main-course/Palak_Paneer.png" alt="Palak Paneer">
+      <div class="card-content">
+        <h3>Palak Paneer</h3>
+        <div class="tags">
+          <span class="tag healthy">Healthy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.5</span>
+        </div>
+        <p class="price">₹200</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="main-courses">
+      <img src="/Images/Menu/Main-course/daalmakhn.jpeg" alt="Dal Makhani">
+      <div class="card-content">
+        <h3>Dal Makhani</h3>
+        <div class="tags">
+          <span class="tag creamy">Creamy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="rating-number">4.7</span>
+        </div>
+        <p class="price">₹180</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="main-courses">
+      <img src="/images/Menu/main-courses/veg-biryani.jpg" alt="Veg Biryani">
+      <div class="card-content">
+        <h3>Veg-Biryani</h3>
+        <div class="tags">
+          <span class="tag bestselling">Bestseller</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.6</span>
+        </div>
+        <p class="price">₹190</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="main-courses">
+      <img src="/Images/Menu/Main-course/chhole bhature.jpg" alt="Chole Bhature">
+      <div class="card-content">
+        <h3>Chole Bhature</h3>
+        <div class="tags">
+          <span class="tag spicy">Spicy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <span class="rating-number">4.3</span>
+        </div>
+        <p class="price">₹150</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="main-courses">
+      <img src="/Images/Menu/Main-course/masaladosa.jpg" alt="Masala Dosa">
+      <div class="card-content">
+        <h3>Masala Dosa</h3>
+        <div class="tags">
+          <span class="tag bestselling">Bestseller</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.7</span>
+        </div>
+        <p class="price">₹160</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="main-courses">
+      <img src="/Images/Menu/Main-course/Idli.png" alt="Idli">
+      <div class="card-content">
+        <h3>Idli</h3>
+        <div class="tags">
+          <span class="tag healthy">Healthy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <span class="rating-number">4.2</span>
+        </div>
+        <p class="price">₹120</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 🍕 PIZZA -->
+    <div class="menu-card" data-category="pizza">
+      <img src="/Images/Menu/pizza/margerita .jpg" alt="Margherita Pizza">
+      <div class="card-content">
+        <h3>Margherita Pizza</h3>
+        <div class="tags">
+          <span class="tag cheesy">Cheesy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.4</span>
+        </div>
+        <p class="price">₹250</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="pizza">
+      <img src="/Images/Menu/pizza/farmhouse pizza.jpg" alt="Farmhouse Pizza">
+      <div class="card-content">
+        <h3>Farmhouse Pizza</h3>
+        <div class="tags">
+          <span class="tag bestselling">Bestseller</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="rating-number">4.8</span>
+        </div>
+        <p class="price">₹320</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="pizza">
+      <img src="/Images/Menu/pizza/paneer tikka pizza.jpg" alt="Paneer Tikka Pizza">
+      <div class="card-content">
+        <h3>Paneer Tikka Pizza</h3>
+        <div class="tags">
+          <span class="tag spicy">Spicy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.7</span>
+        </div>
+        <p class="price">₹350</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="pizza">
+      <img src="/Images/Menu/pizza/Veggie Delight Pizza .jpg" alt="Veggie Delight Pizza">
+      <div class="card-content">
+        <h3>Veggie Delight Pizza</h3>
+        <div class="tags">
+          <span class="tag healthy">Healthy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <span class="rating-number">4.2</span>
+        </div>
+        <p class="price">₹280</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="pizza">
+      <img src="/Images/Menu/pizza/Cheese Burst Pizza.jpg" alt="Cheese Burst Pizza">
+      <div class="card-content">
+        <h3>Cheese Burst Pizza</h3>
+        <div class="tags">
+          <span class="tag cheesy">Cheesy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="rating-number">4.9</span>
+        </div>
+        <p class="price">₹380</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 🍰 DESSERTS -->
+    <div class="menu-card" data-category="desserts">
+      <img src="/Images/Menu/Desserts/Gulab_Jamun.png" alt="Gulab Jamun">
+      <div class="card-content">
+        <h3>Gulab Jamun</h3>
+        <div class="tags">
+          <span class="tag sweet">Sweet</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.6</span>
+        </div>
+        <p class="price">₹60</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="desserts">
+      <img src="/Images/Menu/Desserts/Rasmalai.png" alt="Rasmalai">
+      <div class="card-content">
+        <h3>Rasmalai</h3>
+        <div class="tags">
+          <span class="tag sweet">Sweet</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="rating-number">4.8</span>
+        </div>
+        <p class="price">₹80</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="desserts">
+      <img src="/Images/Menu/Desserts/ice cream.jpg" alt="Ice Cream">
+      <div class="card-content">
+        <h3>Ice Cream (Vanilla/Chocolate)</h3>
+        <div class="tags">
+          <span class="tag cold">Cold</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.5</span>
+        </div>
+        <p class="price">₹70</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="desserts">
+      <img src="/Images/Menu/Desserts/Cake.png" alt="Chocolate Cake">
+      <div class="card-content">
+        <h3>Chocolate Cake</h3>
+        <div class="tags">
+          <span class="tag bestselling">Bestseller</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="rating-number">4.9</span>
+        </div>
+        <p class="price">₹120</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="desserts">
+      <img src="/Images/Menu/Desserts/Kheer.png" alt="Kheer">
+      <div class="card-content">
+        <h3>Kheer</h3>
+        <div class="tags">
+          <span class="tag traditional">Traditional</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <span class="rating-number">4.1</span>
+        </div>
+        <p class="price">₹65</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 🥤 DRINKS -->
+    <div class="menu-card" data-category="drinks">
+      <img src="/Images/Menu/Beverages/chai.png" alt="Masala Chai">
+      <div class="card-content">
+        <h3>Masala Chai</h3>
+        <div class="tags">
+          <span class="tag hot">Hot</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.4</span>
+        </div>
+        <p class="price">₹30</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="drinks">
+      <img src="/Images/Menu/Beverages/coffe.png" alt="Cold Coffee">
+      <div class="card-content">
+        <h3>Cold Coffee</h3>
+        <div class="tags">
+          <span class="tag cold">Cold</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.6</span>
+        </div>
+        <p class="price">₹80</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="drinks">
+      <img src="/Images/Menu/Beverages/Fresh Lime Soda.jpg" alt="Fresh Lime Soda">
+      <div class="card-content">
+        <h3>Fresh Lime Soda</h3>
+        <div class="tags">
+          <span class="tag refreshing">Refreshing</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <span class="rating-number">4.2</span>
+        </div>
+        <p class="price">₹40</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="drinks">
+      <img src="/Images/Menu/Beverages/Mango Smoothie.jpg" alt="Mango Smoothie">
+      <div class="card-content">
+        <h3>Mango Smoothie</h3>
+        <div class="tags">
+          <span class="tag cold">Cold</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <span class="rating-number">4.7</span>
+        </div>
+        <p class="price">₹90</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="drinks">
+      <img src="/Images/Menu/Beverages/Buttermilk (Chaas).jpg" alt="Buttermilk">
+      <div class="card-content">
+        <h3>Buttermilk (Chaas)</h3>
+        <div class="tags">
+          <span class="tag healthy">Healthy</span>
+        </div>
+        <div class="rating">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+          <span class="rating-number">4.0</span>
+        </div>
+        <p class="price">₹25</p>
+        <button class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<script>
+// Category Filter Functionality
+document.addEventListener('DOMContentLoaded', function() {
+  const categoryButtons = document.querySelectorAll('.category-btn');
+  const menuCards = document.querySelectorAll('.menu-card');
+  const searchInput = document.getElementById('searchInput');
+
+  // Category Filter
+  categoryButtons.forEach(button => {
+    button.addEventListener('click', function() {
+      // Remove active class from all buttons
+      categoryButtons.forEach(btn => btn.classList.remove('active'));
+      // Add active class to clicked button
+      this.classList.add('active');
+      
+      const selectedCategory = this.getAttribute('data-category');
+      
+      // Filter menu cards
+      menuCards.forEach(card => {
+        if (selectedCategory === 'all') {
+          card.style.display = 'block';
+        } else {
+          const cardCategory = card.getAttribute('data-category');
+          if (cardCategory === selectedCategory) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        }
+      });
+    });
+  });
+
+  // Search Functionality
+  searchInput.addEventListener('input', function() {
+    const searchTerm = this.value.toLowerCase();
+    
+    menuCards.forEach(card => {
+      const dishName = card.querySelector('h3').textContent.toLowerCase();
+      const tags = Array.from(card.querySelectorAll('.tag')).map(tag => tag.textContent.toLowerCase());
+      
+      if (dishName.includes(searchTerm) || tags.some(tag => tag.includes(searchTerm))) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+
+  // Add to Cart Functionality
+  const addToCartButtons = document.querySelectorAll('.add-to-cart-btn');
+  
+  addToCartButtons.forEach(button => {
+    button.addEventListener('click', function() {
+      // Get product details
+      const card = this.closest('.menu-card');
+      const productName = card.querySelector('h3').textContent;
+      const productPrice = card.querySelector('.price').textContent.replace('₹', '');
+      const productImage = card.querySelector('img').src;
+      
+      // Add to cart array
+      const cartItem = {
+        name: productName,
+        price: productPrice,
+        image: productImage,
+        quantity: 1
+      };
+      
+      // Get existing cart from localStorage
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      
+      // Check if item already exists
+      const existingItemIndex = cart.findIndex(item => item.name === productName);
+      if (existingItemIndex !== -1) {
+        cart[existingItemIndex].quantity += 1;
+      } else {
+        cart.push(cartItem);
+      }
+      
+      // Save to localStorage
+      localStorage.setItem('cart', JSON.stringify(cart));
+      
+      // Update cart count
+      updateCartCount();
+      
+      // Add visual feedback
+      this.textContent = 'Added!';
+      this.style.background = '#8bc34a';
+      
+      // Reset button after 1.5 seconds
+      setTimeout(() => {
+        this.textContent = 'Add to Cart';
+        this.style.background = '#4caf50';
+      }, 1500);
+      
+      // Animate cart icon
+      const cartIcon = document.querySelector('.cart-icon');
+      cartIcon.style.transform = 'scale(1.2)';
+      setTimeout(() => {
+        cartIcon.style.transform = 'scale(1)';
+      }, 200);
+    });
+  });
+  
+  // Function to update cart count
+  function updateCartCount() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const totalItems = cart.reduce((total, item) => total + item.quantity, 0);
+    document.querySelector('.cart-count').textContent = totalItems;
+  }
+  
+  // Initialize cart count on page load
+  updateCartCount();
+
+  // Smooth scroll for hero button
+  const exploreMenuBtn = document.querySelector('.hero-btn.primary');
+  if (exploreMenuBtn) {
+    exploreMenuBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.getElementById('menu-categories').scrollIntoView({
+        behavior: 'smooth'
+      });
+    });
+  }
+});
+
+// Global function to go to cart
+function goToCart() {
+  window.location.href = '/html/cart2.html';
+}
+</script>
+
+</body>
+</html>

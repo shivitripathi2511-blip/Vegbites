@@ -1,0 +1,298 @@
+/* Modern VegBites Footer - Card Style 
+   Clean fresh green design for food website
+   Colors: #4caf50 main, #7ed957 light green
+*/
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  /* Light food-themed background - subtle veggie pattern/gradient */
+  background: linear-gradient(135deg, #f0f9f4 0%, #e8f5e8 50%, #f0f9f4 100%),
+              radial-gradient(circle at 20% 80%, rgba(126, 217, 87, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 80% 20%, rgba(76, 175, 80, 0.05) 0%, transparent 50%);
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Main Footer Container */
+.vegbites-footer {
+  position: relative;
+  padding: 4rem 0;
+  z-index: 10;
+}
+
+.footer-card {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem;
+  background: linear-gradient(135deg, #7ed957 0%, #4caf50 100%);
+  border-radius: 2rem;
+  box-shadow: 
+    0 25px 50px -12px rgba(76, 175, 80, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+}
+
+/* Top Section - White Banner */
+.top-banner {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.top-banner-content {
+  flex: 1;
+}
+
+.top-banner h3 {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+}
+
+.top-banner p {
+  color: #4a5568;
+  margin: 0;
+}
+
+.top-veg-image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 1rem;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.top-button {
+  background: linear-gradient(135deg, #4caf50, #45a049);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 20px rgba(76, 175, 80, 0.4);
+}
+
+.top-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(76, 175, 80, 0.6);
+}
+
+/* Bottom Sections Grid */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.footer-col h4 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.footer-col p, .footer-col li {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+.footer-logo {
+  font-size: 2rem;
+  font-weight: bold;
+  background: linear-gradient(135deg, white 0%, rgba(255,255,255,0.8) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.25rem;
+  transition: all 0.3s ease;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.social-icon:hover {
+  background: #4caf50;
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 10px 25px rgba(76, 175, 80, 0.4);
+}
+
+/* Links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+/* Contact */
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.contact-item i {
+  width: 24px;
+  color: #7ed957;
+}
+
+/* Newsletter */
+.newsletter {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1.25rem;
+  border-radius: 1rem;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.newsletter-input {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: none;
+  border-radius: 0.75rem 0 0 0.75rem;
+  background: white;
+  color: #2d3748;
+  font-size: 1rem;
+}
+
+.newsletter-input::placeholder {
+  color: #a0aec0;
+}
+
+.newsletter-button {
+  padding: 0.875rem 1.5rem;
+  border: none;
+  border-radius: 0 0.75rem 0.75rem 0;
+  background: #ff9800; /* Orange accent */
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsletter-button:hover {
+  background: #f57c00;
+  transform: translateX(5px);
+}
+
+/* Bottom Copyright Strip */
+.footer-bottom {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 0 0 1.5rem 1.5rem;
+  margin-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-card {
+    padding: 2rem 1.5rem;
+    margin: 2rem 1rem;
+    border-radius: 1.5rem;
+  }
+  
+  .top-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.5rem;
+  }
+  
+  .top-veg-image {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .top-button {
+    width: 100%;
+    border-radius: 1rem;
+  }
+  
+  .social-icons {
+    justify-content: center;
+  }
+  
+  .newsletter {
+    padding: 1rem;
+  }
+}
+
+/* Hover animations */
+.footer-links a:hover, .social-icon:hover, .top-button:hover, .newsletter-button:hover {
+  animation: subtleGlow 0.3s ease;
+}
+
+@keyframes subtleGlow {
+  0% { box-shadow: 0 0 5px rgba(126, 217, 87, 0.5); }
+  100% { box-shadow: 0 0 20px rgba(126, 217, 87, 0.8); }
+}
+

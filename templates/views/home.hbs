@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vegbite Website | Shivnai Tripathi</title>
+  <!-- Linking Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <!-- Linking Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="/css/Vegbites2.css">
+  <link rel="stylesheet" href="/css/Signup.css">
+  <link rel="stylesheet" href="/css/Responsive.css">
+  <link rel="stylesheet" href="/css/bot.css">
+  <link rel="stylesheet" href="/css/modern-vegbites-footer.css">
+  <!-- Aos -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Bot Shivnai -->
+  <div id="chat-icon" onclick="toggleChat()">
+    <span id="chat-icon-text" style="color: white; font-size: 24px;">🤖</span> <!-- Updated icon text -->
+  </div>
+
+  <div id="chat-container">
+    <div id="header">
+      <h3 style="margin: 0;">Shivnai Tripathi</h3>
+      <div id="language">
+        <img id="language-icon" src="https://img.icons8.com/ios-filled/50/000000/globe.png"
+          onclick="toggleLanguageSelector()" />
+        <select id="language-selector" onchange="changeLanguage()">
+          <option value="en">🇬🇧 English</option>
+          <option value="hi">🇮🇳 हिन्दी</option>
+          <option value="es">🇪🇸 Español</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="chat-box"></div>
+    <input type="text" id="user-input" onkeypress="checkEnter(event)" placeholder="Type your message...">
+    <button id="send-button" onclick="sendMessage()">Send</button>
+  </div>
+  <!-- Bot end -->
+
+
+
+  <!-- Header / Navbar -->
+  <header>
+    <nav class="navbar">
+      <a href="#" class="nav-logo">
+        <h2 class="logo-text"> Vegbites</h2>
+      </a>
+
+      <ul class="nav-menu">
+        <button id="menu-close-button" class="fas fa-times"></button>
+
+        <li class="nav-item">
+          <a href="#" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="/html/About.html" class="nav-link">About</a>
+        </li>
+        <li class="nav-item">
+          <a href="/html/menu.html" class="nav-link">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a href="#testimonials" class="nav-link">Testimonials</a>
+        </li>
+        <li class="nav-item">
+          <a href="#gallery" class="nav-link">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a href="/html/Contact.html" class="nav-link">Contact</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="#" class="nav-link" id="userDropdown" onclick="toggleDropdown()">Welcome, {{firstName}} <i
+              class="fa fa-caret-down"></i></a>
+          <ul id="dropdownMenu" class="dropdown-menu">
+            <li><a href="/logout" class="logout-btn">Log Out</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <button id="menu-open-button" class="fas fa-bars"></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero-section">
+      <div class="section-content">
+        <div class="hero-details" data-aos="fade-right">
+          <h2 class="title">Best Veg Food</h2>
+          <h3 class="subtitle">Make your day great with our special Tastes!</h3>
+          <p class="description">Welcome to our Kitchen paradise, where every Food tells a story and every Indian
+            Kitchen.</p>
+
+          <div class="buttons">
+            <a href="/html/menu.html" class="button order-now">Order Now</a>
+            <a href="/html/Contact.html" class="button contact-us">Contact Us</a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper" data-aos="zoom-out-down">
+           <img src="/Images/Home/hero2.png"
+            class="hero-image" alt="VegBites Gourmet Veg Food" />  
+        </div>
+      </div>
+    </section>
+
+    <!-- About section -->
+    <section class="about-section" id="about">
+      <div class="section-content">
+        <div class="about-image-wrapper" data-aos="zoom-in">
+          <img src="images/About/Abot_hero.png" alt="About" class="about-image" />
+        </div>
+        <div class="about-details" data-aos="fade-up">
+          <h2 class="section-title" style="text-align: center;">About Us</h2>
+          <p class="text">VegBites offers a delightful selection of vegetarian dishes with a smooth, user-friendly
+            interface. Customers can effortlessly explore the menu, add items to their cart, and proceed to checkout,
+            making online ordering easy and enjoyable. Designed with quality in mind, VegBites is a great choice for
+            delicious vegetarian dining.</p>
+
+          <div class="social-link-list">
+            <a href="/html/About.html"><button>Read More..</button></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials section -->
+    <section class="testimonials-section" id="testimonials">
+      <h2 class="section-title" style="text-align: center;">Testimonials</h2>
+      <div class="section-content">
+        <div class="slider-container swiper">
+          <div class="slider-wrapper">
+            <ul class="testimonials-list swiper-wrapper">
+              <li class="testimonial swiper-slide">
+                <img src="images/Home/Testimonials/testi3.png" alt="User" class="user-image" />
+                <h3 class="name">Gauri Kumari</h3>
+                <i class="feedback">"VegBites is user-friendly, fast, and offers great payment options!"</i>
+              </li>
+              <li class="testimonial swiper-slide">
+                <img src="images/Home/Testimonials/testi4.png" alt="User" class="user-image" />
+                <h3 class="name">Akshita</h3>
+                <i class="feedback">"Love the assistant bot! Easy ordering and smooth checkout process."</i>
+              </li>
+              <li class="testimonial swiper-slide">
+                <img src="images/Home/Testimonials/testi0.png" alt="User" class="user-image" />
+                <h3 class="name">Monu Sharma</h3>
+
+                <i class="feedback">"Simple navigation, responsive cart, and helpful payment options. Excellent!"</i>
+              </li>
+              <li class="testimonial swiper-slide">
+                <img src="images/Home/Testimonials/testi2.png" alt="User" class="user-image" />
+                <h3 class="name">Ritik Roy Kapoor</h3>
+
+                <i class="feedback">"Effortless experience with Gopal bot and multiple payment methods!"</i>
+              </li>
+              <li class="testimonial swiper-slide">
+                <img src="images/Home/Testimonials/Testimonial 4.jpg" alt="User" class="user-image" />
+                <h3 class="name">Ankit Pandey</h3>
+
+                <i class="feedback">"Language support and cart features are excellent. VegBites is fantastic!"
+
+                </i>
+              </li>
+            </ul>
+
+            <div class="swiper-pagination"></div>
+            <div class="swiper-slide-button swiper-button-prev"></div>
+            <div class="swiper-slide-button swiper-button-next"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery section -->
+    <section class="gallery-section" id="gallery">
+      <h2 class="section-title" style="text-align: center;">Gallery</h2>
+      <div class="section-content">
+        <div class="gallery-grid">
+          <div class="gallery-item" data-aos="zoom-in">
+            <div class="gallery-card">
+              <img src="/Images/Home/Gallery/h (1).png" alt="Gallery Image" class="gallery-image" />
+              <div class="gallery-overlay">
+                <div class="gallery-content">
+                  <h3>Delicious Veg Food</h3>
+                  <p>Fresh vegetarian dishes</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+            <div class="gallery-card">
+              <img src="/Images/Home/Gallery/Salada Saborosa_ Uma Explosão de Saúde! Desfrute dos inúmeros benefícios dessa deliciosa salada_ Benefícios Nutricionais_ - Rica em vitaminas A, C, E e K - Fonte de minerais essenciais (cálcio, ferro, potássio) - A.jpg" alt="Gallery Image" class="gallery-image" />
+              <div class="gallery-overlay">
+                <div class="gallery-content">
+                  <h3>Healthy Salads</h3>
+                  <p>Nutritious & tasty</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+            <div class="gallery-card">
+              <img src="/Images/Home/Gallery/h(3).jpg" alt="Gallery Image" class="gallery-image" />
+              <div class="gallery-overlay">
+                <div class="gallery-content">
+                  <h3>Fresh Juices</h3>
+                  <p>Natural & refreshing</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+            <div class="gallery-card">
+              <img src="/Images/Home/Gallery/South Indian Thali With Variety Of Dishes Served On A Traditional Plate Copy Space, South Indian Thali, Indian Food, Vegetable PNG Transparent Image and Clipart for Free Download.jpg" alt="Gallery Image" class="gallery-image" />
+              <div class="gallery-overlay">
+                <div class="gallery-content">
+                  <h3>Special Combos</h3>
+                  <p>Perfect meal deals</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+            <div class="gallery-card">
+              <img src="/Images/Home/Gallery/h(4).jpg" alt="Gallery Image" class="gallery-image" />
+              <div class="gallery-overlay">
+                <div class="gallery-content">
+                  <h3>Desserts</h3>
+                  <p>Sweet endings</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+            <div class="gallery-card">
+              <img src="/Images/Home/Gallery/h(5).jpg" alt="Gallery Image" class="gallery-image" />
+              <div class="gallery-overlay">
+                <div class="gallery-content">
+                  <h3>Burger & Fries</h3>
+                  <p>Crispy & delicious</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Modern VegBites Card Footer -->
+    <footer class="vegbites-footer">
+        <div class="footer-card">
+            <!-- Top White Banner Section -->
+            <div class="top-banner">
+                <div class="top-banner-content">
+                    <h3>Become a Shopper</h3>
+                    <p>Join thousands of happy customers enjoying fresh vegetarian delights daily. Special offers await!</p>
+                </div>
+                  <img src="/images/home/footer.jpg" alt="Fresh Vegetables" class="top-veg-image">
+                <button class="top-button">Get Started</button>
+            </div>
+
+            <!-- Bottom 4 Columns -->
+            <div class="footer-grid">
+                <!-- Column 1: Logo + Description + Social -->
+                <div class="footer-col">
+                    <div class="footer-logo">VegBites</div>
+                    <p>Fresh, delicious vegetarian food delivered to your door. Quality ingredients, authentic flavors for healthy living.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Menu</a></li>
+                        <li><a href="#">Cart</a></li>
+                        <li><a href="#">Order Status</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: About / Customer -->
+                <div class="footer-col">
+                    <h4>About Us</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Values</a></li>
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact + Newsletter -->
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>232 G Tilak Nagar, Allahabad</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 9336312716</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>shivitripathi@gmail.com</span>
+                    </div>
+                    <h4 style="margin-top: 1.5rem;">Newsletter</h4>
+                    <div class="newsletter">
+                        <form style="display: flex;">
+                            <input type="email" class="newsletter-input" placeholder="Enter your email">
+                            <button type="submit" class="newsletter-button">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright Strip -->
+            <div class="footer-bottom">
+                <p>&copy; 2024 VegBites. All rights reserved. | Made with ❤️ for fresh veg lovers</p>
+            </div>
+        </div>
+    </footer>
+
+  </main>
+
+  <!-- Linking Swiper script -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init();
+  </script>
+
+  <!-- Linking custom script -->
+  <script src="/Javascript/script.js"></script>
+  <script src="/Javascript/bot.js"></script>
+
+</body>
+
+</html>
